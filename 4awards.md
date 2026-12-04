@@ -16,7 +16,7 @@ title: Awards
 - Second Place, National Citi Cup Financial Innovation Application Contest, 2016
 - First Prize, National Olympiad Informatics Contest, 2013
 
-<!-- ## Grants
+## Grants
 - Rackham Research Grant, 2024
-- Rackham Conference Travel Grant, 2020 - 2024
-- Doctoral Research Grant, Ross School of Business, 2022 -->
+- Rackham Travel Grant, 2020 - 2024
+- Doctoral Research Grant, Ross School of Business, 2022
