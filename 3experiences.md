@@ -13,7 +13,7 @@ title: Experiences
 &emsp; Risk Analyst Intern
 
 ## Community Service
-- INFORMS Annual Conference Session Co-Chair, 2024
+- INFORMS Annual Conference Session Co-Chair, 2024, 2026
 - Invited Speaker at INFORMS Panel: Minority Issues Forum, 2024
 - Invited Speaker at Michigan Ross PhD Information Session, 2020 - 2024
 - Invited Speaker at Michigan Ross GSI Teaching Panel, 2022
